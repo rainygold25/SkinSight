@@ -1,0 +1,11 @@
+// FIX: Android Gradle Plugin 7.0.4 with Gradle 7.0.2 will not build on a current JDK.
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.3'
+    }
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}

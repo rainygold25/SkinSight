@@ -1,0 +1,14 @@
+<!-- Merge these into app/src/main/res/values/strings.xml.
+     FIX: user-facing text was hard-coded in Java, so none of it could be translated or reviewed. -->
+<resources>
+    <string name="action_treatment">Skin cancer treatment</string>
+    <string name="action_prevention">Skin cancer prevention</string>
+    <string name="status_working">Analysing…</string>
+    <string name="result_retake">Could not read that photo — retake it</string>
+    <string name="result_inconclusive">Not enough confidence to report a result</string>
+    <string name="result_benign">No cancerous pattern matched</string>
+    <string name="result_melanoma">Features consistent with melanoma</string>
+    <string name="result_basal">Features consistent with basal cell carcinoma</string>
+    <string name="result_squamous">Features consistent with squamous cell carcinoma</string>
+    <string name="disclaimer">SkinSight is an educational tool. It is not a medical device, it cannot diagnose or rule out cancer, and it must not be used to decide whether to seek care. Always consult a clinician.</string>
+</resources>
