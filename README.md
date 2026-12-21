@@ -17,7 +17,7 @@ Selected for **oral presentation at ICBCB 2025** (IEEE co-sponsored, Seoul Natio
 ---
 
 ## Demo
-
+https://github.com/user-attachments/assets/c2390641-f89f-47e3-9ac5-51630ed9e5a8
 <!-- Drag skin_cancer_app.mp4 into this spot in GitHub's README editor. Do not commit the
      file and link it - GitHub only plays video from the user-attachments URL that the editor
      generates when you drag it in. -->
